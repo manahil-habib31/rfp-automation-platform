@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# Node
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Env files
+.env
+*.env.local
+
+# Data (keep folder structure, not real files)
+data/uploads/*
+!data/uploads/.gitkeep
+data/sample_rfps/*
+!data/sample_rfps/.gitkeep
+data/app.db
+data/app.db-*
+data/chroma/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Logs
+*.log
