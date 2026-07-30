@@ -15,4 +15,4 @@
 Each module has:
 - `routes.js` — Express router (mount it in `src/api/v1/index.js`)
 - `controller.js` — request/response handling
-- `service.js` — business logic (talks to `src/db/chroma.js` for vector search, `src/db/sqlite.js` for structured data)
+- `service.js` — business logic (talks to `src/db/sqlite.js` for data persistence)

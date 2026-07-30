@@ -1,8 +1,9 @@
-import { BrowserRouter, Routes, Route } from 'react-router-dom'
+import { BrowserRouter, Routes, Route, Link } from 'react-router-dom'
+import DocumentUploadPage from './pages/DocumentUploadPage.jsx'
+import AIAnalysisPage from './pages/AIAnalysisPage.jsx'
 
-// NOTE: Pages below are placeholders — one per UI section in the project plan (Section 11).
-// Each page will pull in components from src/components/<section-name>/
-
+// NOTE: Remaining pages below are still placeholders — one per UI section in the
+// project plan (Section 11) that hasn't been built yet.
 function Placeholder({ title }) {
   return <h2>{title} — coming soon</h2>
 }
@@ -10,10 +11,18 @@ function Placeholder({ title }) {
 export default function App() {
   return (
     <BrowserRouter>
+      <nav className="top-nav">
+        <Link to="/">Dashboard</Link>
+        <Link to="/upload">Upload RFP</Link>
+        <Link to="/analysis">AI Analysis</Link>
+        <Link to="/knowledge-base">Knowledge Base</Link>
+      </nav>
+
       <Routes>
         <Route path="/" element={<Placeholder title="Dashboard" />} />
-        <Route path="/upload" element={<Placeholder title="Upload RFP" />} />
-        <Route path="/documents/:id" element={<Placeholder title="Document Analysis" />} />
+        <Route path="/upload" element={<DocumentUploadPage />} />
+        <Route path="/analysis" element={<AIAnalysisPage />} />
+        <Route path="/analysis/:projectId" element={<AIAnalysisPage />} />
         <Route path="/documents/:id/requirements" element={<Placeholder title="Requirement Analysis" />} />
         <Route path="/documents/:id/gap-analysis" element={<Placeholder title="Gap Analysis" />} />
         <Route path="/documents/:id/go-no-go" element={<Placeholder title="Go / No-Go Dashboard" />} />

@@ -12,4 +12,4 @@ cd frontend
 npm install
 cd ..
 
-echo "Done. Run 'docker compose up' or start chroma/backend/frontend manually (see README.md)."
+echo "Done. Run 'docker compose up' or start backend/frontend manually (see README.md)."

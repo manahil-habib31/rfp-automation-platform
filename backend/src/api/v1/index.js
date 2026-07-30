@@ -2,7 +2,7 @@ import { Router } from 'express'
 
 // NOTE: uncomment each line as the module's routes.js is implemented
 // import knowledgeBaseRoutes from '../../modules/knowledge_base/routes.js'
-// import documentIngestionRoutes from '../../modules/document_ingestion/routes.js'
+import documentIngestionRoutes from '../../modules/document_ingestion/routes.js'
 // import extractionRoutes from '../../modules/extraction/routes.js'
 // import requirementAnalysisRoutes from '../../modules/requirement_analysis/routes.js'
 // import gapAnalysisRoutes from '../../modules/gap_analysis/routes.js'
@@ -14,7 +14,7 @@ import { Router } from 'express'
 const router = Router()
 
 // router.use('/knowledge-base', knowledgeBaseRoutes)
-// router.use('/documents', documentIngestionRoutes)
+router.use('/documents', documentIngestionRoutes)
 // router.use('/extraction', extractionRoutes)
 // router.use('/requirements', requirementAnalysisRoutes)
 // router.use('/gap-analysis', gapAnalysisRoutes)

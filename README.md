@@ -22,15 +22,9 @@ scripts/     Dev/setup scripts
 docker compose up --build
 ```
 - Backend: http://localhost:8000/health
-- ChromaDB: http://localhost:8001
 - Frontend: http://localhost:5173
 
 ### Option B — Manual
-
-**ChromaDB** (needs Python + `pip install chromadb`, or just use Docker for this one service)
-```bash
-chroma run --path ./data/chroma --port 8001
-```
 
 **Backend**
 ```bash
